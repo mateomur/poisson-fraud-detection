@@ -1,0 +1,9 @@
+# Fonts
+*.ttf
+*.otf
+fonts/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store

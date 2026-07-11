@@ -6,8 +6,11 @@ Visual companion to [LinkedIn Post #4](https://www.linkedin.com/in/mateomur/) in
 
 Two-panel visualization exploring the Poisson distribution through a fraud detection lens:
 
-- **Panel 1:** PMF with λ=3 — highlighting the tail (k ≥ 7) where low-probability, high-impact events live
-- **Panel 2:** How the risk profile shifts dramatically as λ grows (3 → 6 → 10)
+**Panel 1 — The distribution**
+![Panel 1](post4_panel1.png)
+
+**Panel 2 — What happens when λ grows**
+![Panel 2](post4_panel2.png)
 
 ## Key concept
 
@@ -16,10 +19,11 @@ Poisson models the number of events occurring over a fixed time interval at a kn
 ## Run it
 
 ```bash
-pip install matplotlib numpy scipy
+pip install -r requirements.txt
 python poisson_post.py
 ```
 
+PNGs are saved in the same directory where you run the script.
 
 ## Color palette
 
